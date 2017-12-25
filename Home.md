@@ -12,6 +12,10 @@
 4. 原点位于模型的左上角  
 5. 勾选"Use Relative Path
 
+工程路径： "D:/工程01"  
+贴图路径： "D:/工程01/沙发01/贴图01.jpg"  
+texture_searchpath：D:/工程01/  
+
 # 家具ESS路径：
 1. Skp中每个家具模型做成一个单独的Component， Component的definition的字典“info”中的“render_path”字段給出ess完整路径名。
 比如”./model/sofa/A01.ess”。  
