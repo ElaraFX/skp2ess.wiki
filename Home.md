@@ -6,7 +6,11 @@
 1. 原点位于模型的左上角  
 
 # ESS 导出
-
+1. 3dsmax 指定工程路径
+2. 贴图路径相对于工程路径
+3. 使用Asset Tracking指定贴图路径
+4. 原点位于模型的左上角  
+5. 勾选"Use Relative Path
 
 # 家具ESS路径：
 1. Skp中每个家具模型做成一个单独的Component， Component的definition的字典“info”中的“render_path”字段給出ess完整路径名。
