@@ -28,3 +28,22 @@ Skp中的墙体材质和贴图可以分开，贴图为skp中正常贴图，而�
 # 墙体纹理路径:
 Skp中每一面墙做成一个group，group内部即是墙面，墙体的纹理完整路径写到group的字典“info”中的“render_path”字段。用Ruby API可以按照如下方法设置该参数：
 group.definition.set_attribute(“info”, “render_path”, “D:/test/test_path”) 
+
+# 日景
+1. exposure  
+exposure_value = 0.5  
+exposure_whitepoint = 6500.0  
+
+2. hdr
+outputAmount = 100  
+
+3. sun
+intensity = 94.24778  
+color = 0.94902 0.776471 0.619608  
+
+4. area light
+intensity = 30  
+
+5. ies
+intensity = 9600 lm  
+# 夜景
