@@ -46,4 +46,25 @@ intensity = 30
 
 5. ies  
 intensity = 9600 lm  
+
 # 夜景
+
+1. exposure  
+exposure_value = -0.5
+exposure_highlight = 0.1
+exposure_shadow = 0.4
+exposure_saturation = 1.3
+exposure_whitepoint = 6000.0
+display_gamma = 2.596
+
+2. hdr  
+outputAmount = 20  
+
+3. sun  
+intensity = 0
+
+4. area light  
+intensity = 30  
+
+5. ies  
+intensity = 9600 lm  
