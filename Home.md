@@ -68,3 +68,14 @@ intensity = 30
 
 5. ies  
 intensity = 9600 lm  
+
+# 服务器路径设置
+
+1. 设置skp内置贴图路径  
+-texture_searchpath 
+
+2. 设置精模路径  
+-scene_searchpath
+  
+3. 设置精模贴图路径  
+-texture_searchpath  
