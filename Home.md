@@ -34,16 +34,16 @@ group.definition.set_attribute(“info”, “render_path”, “D:/test/test_pa
 exposure_value = 0.5  
 exposure_whitepoint = 6500.0  
 
-2. hdr
+2. hdr  
 outputAmount = 100  
 
-3. sun
+3. sun  
 intensity = 94.24778  
 color = 0.94902 0.776471 0.619608  
 
-4. area light
+4. area light  
 intensity = 30  
 
-5. ies
+5. ies  
 intensity = 9600 lm  
 # 夜景
